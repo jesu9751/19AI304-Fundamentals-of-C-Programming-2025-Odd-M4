@@ -1,7 +1,7 @@
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M4
 # IAPR-4- Module 4 - FoC
-# NAME : Kevin P
-# REGNO : 212224040159
+# NAME : Jesu Joyal J
+# REGNO : 212225040154
 ## 7. Implementation of Functions.
 ## 8. Implementation of passing parameters.
 # Ex.No:16
